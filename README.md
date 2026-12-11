@@ -45,3 +45,4 @@ Requiere Go >= 1.23
 * **/drop** - Descarga el contenido de una url en un bucket en especifico.
 * **/configdropper** - Configura el acceso a un dropper para poder usar el comando /drop.
 * **/deletedropperconfig** - Elimina la configuracion actual del dropper.
+test
